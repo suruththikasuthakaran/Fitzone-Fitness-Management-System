@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Staff Login | FitZone Fitness Center</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: url('../assets/staff/staff1.jpg') no-repeat center center fixed;
+      background-size: cover;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .form-box {
+      background: rgba(0, 0, 0, 0.85);
+      padding: 40px;
+      border-radius: 16px;
+      width: 100%;
+      max-width: 400px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+      color: #fff;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 10px;
+      font-size: 28px;
+      font-weight: 600;
+      color: #ff416c;
+    }
+
+    .subtitle {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 15px;
+      color: #ccc;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 500;
+      color: #eee;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 20px;
+      border: none;
+      border-radius: 8px;
+      background-color: #2e2e2e;
+      color: #fff;
+      font-size: 15px;
+      transition: 0.3s ease;
+    }
+
+    input[type="text"]::placeholder,
+    input[type="password"]::placeholder {
+      color: #aaa;
+    }
+
+    input[type="text"]:focus,
+    input[type="password"]:focus {
+      outline: none;
+      background-color: #3a3a3a;
+      box-shadow: 0 0 5px #ff416c;
+    }
+
+    .button-group {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    input[type="submit"],
+    input[type="button"] {
+      width: 48%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 15px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    input[type="submit"] {
+      background: linear-gradient(to right, #c81f49, #ff416c);
+      color: white;
+    }
+
+    input[type="submit"]:hover {
+      background: linear-gradient(to right, #a8143a, #e2365a);
+      transform: scale(1.05);
+    }
+
+    input[type="button"] {
+  background: linear-gradient(to right, #555, #888);
+  color: white;
+  transition: 0.3s ease;
+}
+
+input[type="button"]:hover {
+  background: linear-gradient(to right, #444, #777);
+  transform: scale(1.05);
+}
+
+    @media (max-width: 480px) {
+      .form-box {
+        padding: 30px 20px;
+        margin: 0 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <form class="form-box" action="staff.php" method="post">
+    <h2>Staff Login</h2>
+    <div class="subtitle">Welcome to FitZone Fitness Center</div>
+
+    <label for="username">Username:</label>
+    <input type="text" id="username" name="username" placeholder="Enter username" required>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" placeholder="Enter password" required>
+
+    <div class="button-group">
+      <input type="submit" value="Login">
+      <input type="button" value="Cancel" onclick="document.getElementById('username').value='';document.getElementById('password').value='';">
+    </div>
+  </form>
+</body>
+</html>

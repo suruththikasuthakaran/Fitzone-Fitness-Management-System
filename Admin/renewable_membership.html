@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Renew Membership - FitZone Fitness Center</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: url('/assets/common/inquiry-4.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      display: flex;
+      width: 90%;
+      max-width: 900px;
+      background: #111;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 0 25px rgba(255, 0, 0, 0.2);
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .form-image {
+      flex: 1;
+      background-image: url('/assets/common/inquiry-2.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .form-section {
+      flex: 1;
+      padding: 40px 30px;
+      background: #000;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 26px;
+      margin-bottom: 30px;
+      color: #ff0000; /* Red heading */
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 14px;
+      color: #ddd;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 12px 15px;
+      font-size: 14px;
+      background: #1a1a1a;
+      border: 1px solid #444;
+      color: #fff;
+      border-radius: 6px;
+      transition: border-color 0.3s ease;
+    }
+
+    input:focus, select:focus {
+      border-color: #ff0000;
+      outline: none;
+    }
+
+    .btn-renew {
+      width: 100%;
+      padding: 12px;
+      background-color: #ff0000;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .btn-renew:hover {
+      background-color: #cc0000;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .form-image {
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="form-image"></div>
+    <div class="form-section">
+      <h2>Renewable Membership Management</h2>
+      <form action="process_payment.php" method="POST">
+        <div class="form-group">
+          <label for="member_id">Member ID:</label>
+          <input type="number" id="member_id" name="member_id" required />
+        </div>
+        <div class="form-group">
+          <label for="plan">Membership Plan:</label>
+          <select id="plan" name="plan" required>
+            <option value="Standard">Standard Plan</option>
+            <option value="Professional">Professional Plan</option>
+            <option value="Ultimate">Ultimate Plan</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-renew">Renew Membership</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
